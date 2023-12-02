@@ -1,3 +1,6 @@
+
+![covid19data](https://github.com/Swamh/Dashboard-Pictures/assets/58577548/673b04f5-649b-40b2-b440-bb019dd14f52)
+![StudentTurnoverReport](https://github.com/Swamh/Dashboard-Pictures/assets/58577548/c2fc55bf-5d28-4495-b460-4d7a88a9d43a)
 Welcome to the Dashboard-Pictures!
 ![Coca Cola Dashboard](https://github.com/Swamh/Dashboard-Pictures/assets/58577548/c2f0361b-d2bc-472b-b58c-ebbcd1ce7780)
 ![Cookies Revenue Dashboard](https://github.com/Swamh/Dashboard-Pictures/assets/58577548/6bdc6aca-0b01-4e82-bf5e-1713b82d8223)
